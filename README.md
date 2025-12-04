@@ -33,7 +33,7 @@ Solo se ha testeado con la version Python **3.14.0**. Otras versiones pueden fun
 
 1. Clona el repositorio:
 ```baspowershell
-git clone
+git clone https://github.com/xOverlap/big-data-bronze-silver.git
 cd big-data
 ```
 
