@@ -1,0 +1,85 @@
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | ============================================================
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | INICIO DEL PROCESO BRONZE - INGESTA DE DATOS
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | ============================================================
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | ----------------------------------------
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | PASO 1: Procesando CSV
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | ----------------------------------------
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Leyendo archivo CSV: C:\Users\xOverlap\Desktop\big-data\lidl_project\clientes_info.csv
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | CSV leido exitosamente. Registros: 500
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Validando datos de CSV...
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | ==================================================
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | RESUMEN DE VALIDACIÓN
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | ==================================================
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Total registros procesados: 500
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Registros válidos: 500
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Registros inválidos: 0
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Errores encontrados: 0
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Advertencias: 0
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Tasa de validación: 100.00%
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | ==================================================
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Guardando datos de csv en Bronze...
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Datos guardados en: C:\Users\xOverlap\Desktop\big-data\bronze\ventas\csv_data.parquet
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Registros guardados: 500
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | ----------------------------------------
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | PASO 2: Procesando SQL
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | ----------------------------------------
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Leyendo archivo SQL: C:\Users\xOverlap\Desktop\big-data\lidl_project\clientes.sql
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | SQL procesado exitosamente. Registros: 500
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Validando datos de SQL...
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | ==================================================
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | RESUMEN DE VALIDACIÓN
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | ==================================================
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Total registros procesados: 500
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Registros válidos: 500
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Registros inválidos: 0
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Errores encontrados: 0
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Advertencias: 0
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Tasa de validación: 100.00%
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | ==================================================
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Guardando datos de sql en Bronze...
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Datos guardados en: C:\Users\xOverlap\Desktop\big-data\bronze\ventas\sql_data.parquet
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Registros guardados: 500
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | ----------------------------------------
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | PASO 3: Procesando TXT
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | ----------------------------------------
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Leyendo archivo TXT: C:\Users\xOverlap\Desktop\big-data\lidl_project\clientes_extra.txt
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | TXT leido exitosamente, Registros: 500
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Validando datos de TXT...
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | ==================================================
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | RESUMEN DE VALIDACIÓN
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | ==================================================
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Total registros procesados: 500
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Registros válidos: 500
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Registros inválidos: 0
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Errores encontrados: 0
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Advertencias: 0
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Tasa de validación: 100.00%
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | ==================================================
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Guardando datos de txt en Bronze...
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Datos guardados en: C:\Users\xOverlap\Desktop\big-data\bronze\ventas\txt_data.parquet
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Registros guardados: 500
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | ============================================================
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | RESUMEN FINAL DEL PROCESO BRONZE
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | ============================================================
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Archivos procesados: 3
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | Tiempo total: 0.18 segundos
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | ----------------------------------------
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | CSV:
+2025-11-28 16:02:19 | INFO     | bronze_ingestion |   - Total: 500
+2025-11-28 16:02:19 | INFO     | bronze_ingestion |   - Validos: 500
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | ----------------------------------------
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | SQL:
+2025-11-28 16:02:19 | INFO     | bronze_ingestion |   - Total: 500
+2025-11-28 16:02:19 | INFO     | bronze_ingestion |   - Validos: 500
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | ----------------------------------------
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | TXT:
+2025-11-28 16:02:19 | INFO     | bronze_ingestion |   - Total: 500
+2025-11-28 16:02:19 | INFO     | bronze_ingestion |   - Validos: 500
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | ============================================================
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | PROCESO BRONZE COMPLETADO EXITOSAMENTE
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | ============================================================
+2025-11-28 16:02:19 | INFO     | bronze_ingestion | 
+Archivos generados en: C:\Users\xOverlap\Desktop\big-data\bronze\ventas
+2025-11-28 16:02:19 | INFO     | bronze_ingestion |   - csv_data.parquet
+2025-11-28 16:02:19 | INFO     | bronze_ingestion |   - sql_data.parquet
+2025-11-28 16:02:19 | INFO     | bronze_ingestion |   - txt_data.parquet

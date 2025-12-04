@@ -1,0 +1,80 @@
+2025-11-28 16:02:32 | INFO     | silver_processing | ============================================================
+2025-11-28 16:02:32 | INFO     | silver_processing | INICIO DEL PROCESO SILVER - LIMPIEZA Y TRANSFORMACIÓN
+2025-11-28 16:02:32 | INFO     | silver_processing | ============================================================
+2025-11-28 16:02:32 | INFO     | silver_processing | Iniciando SparkSession...
+2025-11-28 16:02:37 | INFO     | silver_processing | SparkSession iniciada correctamente
+2025-11-28 16:02:37 | INFO     | silver_processing | ----------------------------------------
+2025-11-28 16:02:37 | INFO     | silver_processing | PASO 1: Cargando datos de Bronze
+2025-11-28 16:02:37 | INFO     | silver_processing | ----------------------------------------
+2025-11-28 16:02:37 | INFO     | silver_processing | Cargando datos de Bronze: C:\Users\xOverlap\Desktop\big-data\bronze\ventas\csv_data.parquet
+2025-11-28 16:02:42 | INFO     | silver_processing | Registros cargados de csv: 500
+2025-11-28 16:02:42 | INFO     | silver_processing | Cargando datos de Bronze: C:\Users\xOverlap\Desktop\big-data\bronze\ventas\sql_data.parquet
+2025-11-28 16:02:42 | INFO     | silver_processing | Registros cargados de sql: 500
+2025-11-28 16:02:42 | INFO     | silver_processing | Cargando datos de Bronze: C:\Users\xOverlap\Desktop\big-data\bronze\ventas\txt_data.parquet
+2025-11-28 16:02:42 | INFO     | silver_processing | Registros cargados de txt: 500
+2025-11-28 16:02:42 | INFO     | silver_processing | ----------------------------------------
+2025-11-28 16:02:42 | INFO     | silver_processing | PASO 2: Uniendo DataFrames
+2025-11-28 16:02:42 | INFO     | silver_processing | ----------------------------------------
+2025-11-28 16:02:42 | INFO     | silver_processing | Uniendo DataFrames...
+2025-11-28 16:02:44 | INFO     | silver_processing | Registros despues del JOIN: 500
+2025-11-28 16:02:44 | INFO     | silver_processing | ----------------------------------------
+2025-11-28 16:02:44 | INFO     | silver_processing | PASO 3: Normalizando texto
+2025-11-28 16:02:44 | INFO     | silver_processing | ----------------------------------------
+2025-11-28 16:02:44 | INFO     | silver_processing | ----------------------------------------
+2025-11-28 16:02:44 | INFO     | silver_processing | PASO 4: Estandarizando fechas
+2025-11-28 16:02:44 | INFO     | silver_processing | ----------------------------------------
+2025-11-28 16:02:44 | INFO     | silver_processing | ----------------------------------------
+2025-11-28 16:02:44 | INFO     | silver_processing | PASO 5: Manejando valores nulos
+2025-11-28 16:02:44 | INFO     | silver_processing | ----------------------------------------
+2025-11-28 16:02:44 | INFO     | silver_processing | ----------------------------------------
+2025-11-28 16:02:44 | INFO     | silver_processing | PASO 6: Convirtiendo tipos de datos
+2025-11-28 16:02:44 | INFO     | silver_processing | ----------------------------------------
+2025-11-28 16:02:44 | INFO     | silver_processing | ----------------------------------------
+2025-11-28 16:02:44 | INFO     | silver_processing | PASO 7: Creando columnas derivadas
+2025-11-28 16:02:44 | INFO     | silver_processing | ----------------------------------------
+2025-11-28 16:02:44 | INFO     | silver_processing | ----------------------------------------
+2025-11-28 16:02:44 | INFO     | silver_processing | PASO 8: Seleccionando columnas finales
+2025-11-28 16:02:44 | INFO     | silver_processing | ----------------------------------------
+2025-11-28 16:02:44 | INFO     | silver_processing | 
+========================================
+2025-11-28 16:02:44 | INFO     | silver_processing | ESQUEMA DE DATOS SILVER FINAL
+2025-11-28 16:02:44 | INFO     | silver_processing | ========================================
+2025-11-28 16:02:44 | INFO     | silver_processing | 
+MUESTRA DE DATOS (DATOS SILVER FINAL):
+2025-11-28 16:02:46 | INFO     | silver_processing | ----------------------------------------
+2025-11-28 16:02:46 | INFO     | silver_processing | PASO 9: Guardando en Silver
+2025-11-28 16:02:46 | INFO     | silver_processing | ----------------------------------------
+2025-11-28 16:02:46 | INFO     | silver_processing | Guardando datos en Silver: C:\Users\xOverlap\Desktop\big-data\silver\ventas
+2025-11-28 16:02:47 | INFO     | silver_processing | Datos guardados exitosamente en: C:\Users\xOverlap\Desktop\big-data\silver\ventas\clientes_unificados.parquet
+2025-11-28 16:02:47 | INFO     | silver_processing | ============================================================
+2025-11-28 16:02:47 | INFO     | silver_processing | RESUMEN FINAL DEL PROCESO SILVER
+2025-11-28 16:02:47 | INFO     | silver_processing | ============================================================
+2025-11-28 16:02:48 | INFO     | silver_processing | Registros procesados: 500
+2025-11-28 16:02:48 | INFO     | silver_processing | Columnas finales: 18
+2025-11-28 16:02:48 | INFO     | silver_processing | Tiempo total: 15.16 segundos
+2025-11-28 16:02:48 | INFO     | silver_processing | ----------------------------------------
+2025-11-28 16:02:48 | INFO     | silver_processing | Transformaciones aplicadas:
+2025-11-28 16:02:48 | INFO     | silver_processing |   - Normalizacion de texto (nombre, apellido)
+2025-11-28 16:02:48 | INFO     | silver_processing |   - Normalizacion de comuna (sin tildes, mayusculas)
+2025-11-28 16:02:48 | INFO     | silver_processing |   - Normalizacion de religion
+2025-11-28 16:02:48 | INFO     | silver_processing |   - Normalizacion de tipo alimentacion
+2025-11-28 16:02:48 | INFO     | silver_processing |   - Estandarizacion de fechas (ISO format)
+2025-11-28 16:02:48 | INFO     | silver_processing |   - Conversion de tarjeta_beneficios a boolean
+2025-11-28 16:02:48 | INFO     | silver_processing |   - Manejo de valores nulos
+2025-11-28 16:02:48 | INFO     | silver_processing |   - Calculo de edad
+2025-11-28 16:02:48 | INFO     | silver_processing |   - Calculo de dias desde ultima compra
+2025-11-28 16:02:48 | INFO     | silver_processing |   - Creacion de nombre_completo
+2025-11-28 16:02:48 | INFO     | silver_processing | ============================================================
+2025-11-28 16:02:48 | INFO     | silver_processing | PROCESO SILVER COMPLETADO EXITOSAMENTE
+2025-11-28 16:02:48 | INFO     | silver_processing | ============================================================
+2025-11-28 16:02:48 | INFO     | silver_processing | 
+ESTADÍSTICAS BÁSICAS:
+2025-11-28 16:02:48 | INFO     | silver_processing | ----------------------------------------
+2025-11-28 16:02:48 | INFO     | silver_processing | 
+Distribucion por tipo_cliente:
+2025-11-28 16:02:49 | INFO     | silver_processing | 
+Distribucion por comuna:
+2025-11-28 16:02:49 | INFO     | silver_processing | 
+Distribucion por tipo_compra:
+2025-11-28 16:02:50 | INFO     | silver_processing | 
+SparkSession detenida correctamente
